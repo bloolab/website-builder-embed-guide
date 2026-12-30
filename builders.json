@@ -1,0 +1,593 @@
+{
+  "description": "Where to paste a third-party embed snippet (a reviews widget, a form, any <div> + <script>) in each website builder, what that box is called there, and how it breaks. Maintained by BlooTrue.",
+  "source": "https://www.blootrue.com",
+  "license": "MIT",
+  "count": 80,
+  "builders": [
+    {
+      "name": "10Web",
+      "slug": "10web",
+      "pasteInto": "Elementor HTML widget",
+      "breaks": "10Web builds on WordPress + Elementor, so the standard Elementor HTML widget is all you need: no plugin needed, or use our free plugin.",
+      "guide": "https://www.blootrue.com/widgets/10web"
+    },
+    {
+      "name": "Aruba",
+      "slug": "aruba",
+      "pasteInto": "Blocco HTML personalizzato",
+      "breaks": "The Blocco HTML personalizzato has two modes. HTML mode treats the content as static page structure, while Script mode runs it as code, which is what the widget needs. Each block also carries a GDPR cookie category: if you pick one that visitors must accept, anyone who declines sees an empty space where the reviews should be.",
+      "guide": "https://www.blootrue.com/widgets/aruba"
+    },
+    {
+      "name": "Base44",
+      "slug": "base44",
+      "pasteInto": "AI chat prompt",
+      "breaks": "Base44 builds a React app, so the snippet's class must become className and the loader script belongs in index.html, loaded once, rather than inside a page. The AI handles both when you ask. Edits stay in the editor until you click Publish, so the reviews show in the preview before they reach the live app.",
+      "guide": "https://www.blootrue.com/widgets/base44"
+    },
+    {
+      "name": "Big Cartel",
+      "slug": "bigcartel",
+      "pasteInto": "Shop designer",
+      "breaks": "Code in Advanced template code is part of the theme, so Big Cartel removes it when you switch or update the theme. Integration Code stays when the theme changes.",
+      "planNote": "Custom pages, Integration Code and theme code are on Big Cartel's paid plans (Platinum and Diamond), not on the free Gold plan.",
+      "guide": "https://www.blootrue.com/widgets/bigcartel"
+    },
+    {
+      "name": "BigCommerce",
+      "slug": "bigcommerce",
+      "pasteInto": "HTML widget",
+      "breaks": "Page Builder shows a placeholder frame for HTML widgets on the canvas, so check the published page for the rendered reviews. On a plain content page under Storefront > Web Pages, the Source code button in the editor's toolbar takes the same code.",
+      "guide": "https://www.blootrue.com/widgets/bigcommerce"
+    },
+    {
+      "name": "Blogger",
+      "slug": "blogger",
+      "pasteInto": "HTML/JavaScript gadget",
+      "breaks": "For a single post instead of the layout, switch the post editor to HTML view before pasting: Compose view escapes the code.",
+      "guide": "https://www.blootrue.com/widgets/blogger"
+    },
+    {
+      "name": "Bolt",
+      "slug": "bolt",
+      "pasteInto": "chatbox prompt",
+      "breaks": "A Bolt project is a React app, usually built with Vite, so the snippet's class must become className and the loader belongs in index.html, loaded once, not inside a component. Bolt makes both edits when you ask. Publishing is its own step: the change sits in the preview until you click Update in the Publish menu.",
+      "guide": "https://www.blootrue.com/widgets/bolt"
+    },
+    {
+      "name": "Bubble",
+      "slug": "bubble",
+      "pasteInto": "HTML element",
+      "breaks": "Give the HTML element enough height (or enable 'stretch to fit content') so longer review layouts aren't clipped.",
+      "guide": "https://www.blootrue.com/widgets/bubble"
+    },
+    {
+      "name": "Canva",
+      "slug": "canva",
+      "pasteInto": "Embed element",
+      "breaks": "Canva websites accept URL embeds, not raw HTML: always use the widget URL variant from the embed panel.",
+      "guide": "https://www.blootrue.com/widgets/canva"
+    },
+    {
+      "name": "Carrd",
+      "slug": "carrd",
+      "pasteInto": "Embed element",
+      "breaks": "Embed elements only render on the published site, never inside the Carrd editor.",
+      "planNote": "Embed elements require Carrd Pro Standard or higher.",
+      "guide": "https://www.blootrue.com/widgets/carrd"
+    },
+    {
+      "name": "ClickFunnels",
+      "slug": "clickfunnels",
+      "pasteInto": "Custom JS/HTML element",
+      "breaks": "The editor shows a code placeholder; ClickFunnels renders the widget on the live page and in Preview only.",
+      "guide": "https://www.blootrue.com/widgets/clickfunnels"
+    },
+    {
+      "name": "Craft CMS",
+      "slug": "craft",
+      "pasteInto": "Twig template",
+      "breaks": "Craft has no HTML block for editors. Pages come from Twig templates, so the code goes into a file of your project, not into a field in the control panel: Twig HTML-encodes what a field prints, and visitors would read the code as text.",
+      "guide": "https://www.blootrue.com/widgets/craft"
+    },
+    {
+      "name": "DecoNetwork",
+      "slug": "deconetwork",
+      "pasteInto": "HTML Widget",
+      "breaks": "The HTML Widget runs scripts, so the widget code works there as it is, with nothing to add. DecoNetwork's Custom Code Snippets are meant for site-wide scripts such as chat or analytics and do not place anything at a spot on a page, so they are the wrong home for reviews.",
+      "guide": "https://www.blootrue.com/widgets/deconetwork"
+    },
+    {
+      "name": "Divi",
+      "slug": "divi",
+      "pasteInto": "Code module",
+      "breaks": "Use the Code module, not a Text module: Divi's text module runs the content through the visual editor and breaks scripts.",
+      "guide": "https://www.blootrue.com/widgets/divi"
+    },
+    {
+      "name": "Drupal",
+      "slug": "drupal",
+      "pasteInto": "Custom block (Full HTML)",
+      "breaks": "Restricted text formats strip script tags: the block must use Full HTML, or the reviews never render.",
+      "guide": "https://www.blootrue.com/widgets/drupal"
+    },
+    {
+      "name": "Duda",
+      "slug": "duda",
+      "pasteInto": "HTML widget",
+      "breaks": "Duda fires widget code inside its own frame on the canvas; use Preview to judge spacing before publishing.",
+      "guide": "https://www.blootrue.com/widgets/duda"
+    },
+    {
+      "name": "Durable",
+      "slug": "durable",
+      "pasteInto": "Custom Code block",
+      "breaks": "Durable's editor may show the block frame while editing: the reviews render on the published site.",
+      "planNote": "Custom code may require a paid Durable plan.",
+      "guide": "https://www.blootrue.com/widgets/durable"
+    },
+    {
+      "name": "e-monsite",
+      "slug": "emonsite",
+      "pasteInto": "Éditeur HTML widget",
+      "breaks": "Put the code in its own line with the Éditeur HTML widget, not in a text block: the visual text editor turns pasted code into plain text on the page. A separate line also keeps the widget from disturbing the layout of the lines around it.",
+      "guide": "https://www.blootrue.com/widgets/emonsite"
+    },
+    {
+      "name": "Ecwid",
+      "slug": "ecwid",
+      "pasteInto": "custom code section",
+      "breaks": "Inside another platform (Ecwid-in-WordPress etc.), paste the code into the host page instead of the Ecwid store widget.",
+      "guide": "https://www.blootrue.com/widgets/ecwid"
+    },
+    {
+      "name": "Elementor",
+      "slug": "elementor",
+      "pasteInto": "HTML widget",
+      "breaks": "Use the HTML widget, not a Text Editor widget: the text editor sanitizes script tags on save.",
+      "guide": "https://www.blootrue.com/widgets/elementor"
+    },
+    {
+      "name": "Framer",
+      "slug": "framer",
+      "pasteInto": "Embed component",
+      "breaks": "Set the Embed component to fixed height matching the widget, or Framer's auto-layout can collapse it on mobile breakpoints.",
+      "guide": "https://www.blootrue.com/widgets/framer"
+    },
+    {
+      "name": "GoDaddy",
+      "slug": "godaddy",
+      "pasteInto": "HTML section",
+      "breaks": "GoDaddy renders custom HTML on the published site, not in the editor preview: always check the live URL after publishing.",
+      "guide": "https://www.blootrue.com/widgets/godaddy"
+    },
+    {
+      "name": "GoHighLevel",
+      "slug": "gohighlevel",
+      "pasteInto": "Custom Code element",
+      "breaks": "Preview mode sometimes blocks third-party scripts: judge the widget on the published funnel URL.",
+      "guide": "https://www.blootrue.com/widgets/gohighlevel"
+    },
+    {
+      "name": "Google Sites",
+      "slug": "googlesites",
+      "pasteInto": "Embed code block",
+      "breaks": "Google Sites sandboxes embeds in an iframe of fixed size: drag the embed's frame taller if reviews look clipped.",
+      "guide": "https://www.blootrue.com/widgets/googlesites"
+    },
+    {
+      "name": "HostGator",
+      "slug": "hostgator",
+      "pasteInto": "Insertar element",
+      "breaks": "The site stays a draft (Rascunho) that only you can see until you click Publicar site. Saving with Atualização keeps your edits, but visitors see them only after you publish. The site-wide code fields under Configurações do projeto are for tracking scripts in the head or footer; the review widget goes in an Insertar element, where it shows on the page.",
+      "guide": "https://www.blootrue.com/widgets/hostgator"
+    },
+    {
+      "name": "Hostinger",
+      "slug": "hostinger",
+      "pasteInto": "Embed code element",
+      "breaks": "The builder preview may collapse the element until published: check the live page for true sizing.",
+      "guide": "https://www.blootrue.com/widgets/hostinger"
+    },
+    {
+      "name": "HubSpot",
+      "slug": "hubspot",
+      "pasteInto": "Rich Text module (Source code)",
+      "breaks": "HubSpot's page editor has no HTML module, so the code goes in through the Source code window. Pasted into the visible text, it shows up as characters instead of reviews.",
+      "planNote": "HubSpot lists this for all its products and plans, the free one included.",
+      "guide": "https://www.blootrue.com/widgets/hubspot"
+    },
+    {
+      "name": "iFrame",
+      "slug": "iframe",
+      "pasteInto": "plain iframe snippet",
+      "breaks": "The iframe variant needs no script permissions at all: it works even on platforms that strip script tags.",
+      "guide": "https://www.blootrue.com/widgets/iframe"
+    },
+    {
+      "name": "ikas",
+      "slug": "ikas",
+      "pasteInto": "Script Content box",
+      "breaks": "ikas keeps a saved copy of every page and renews it only after somebody opens that page. So the first visit after you add the script can still show the old page. Open the page, wait a minute and reload it.",
+      "guide": "https://www.blootrue.com/widgets/ikas"
+    },
+    {
+      "name": "Instapage",
+      "slug": "instapage",
+      "pasteInto": "HTML widget",
+      "breaks": "Instapage shows custom HTML as a grey placeholder in the builder: use Preview or the published page to see the rendered reviews.",
+      "guide": "https://www.blootrue.com/widgets/instapage"
+    },
+    {
+      "name": "IONOS",
+      "slug": "ionos",
+      "pasteInto": "HTML Module element",
+      "breaks": "The HTML Module is not included in every MyWebsite Now plan: if you don't see it, your IONOS package may need an upgrade.",
+      "planNote": "The HTML Module is not available in all IONOS MyWebsite Now plans.",
+      "guide": "https://www.blootrue.com/widgets/ionos"
+    },
+    {
+      "name": "Jimdo",
+      "slug": "jimdo",
+      "pasteInto": "Widget / HTML element",
+      "breaks": "Jimdo's newer Dolphin editor does not support custom code: the Widget/HTML element exists in Jimdo Creator only.",
+      "planNote": "Jimdo's plan list includes external widgets from Creator Pro up, not on the free Creator plan.",
+      "guide": "https://www.blootrue.com/widgets/jimdo"
+    },
+    {
+      "name": "Joomla",
+      "slug": "joomla",
+      "pasteInto": "Custom HTML module",
+      "breaks": "TinyMCE strips script tags on save: switch the editor to 'None'/CodeMirror before pasting, or the embed silently disappears.",
+      "guide": "https://www.blootrue.com/widgets/joomla"
+    },
+    {
+      "name": "Jumpseller",
+      "slug": "jumpseller",
+      "pasteInto": "page code view",
+      "breaks": "Stay in code view when saving: toggling back to the visual editor can rewrite the pasted snippet.",
+      "guide": "https://www.blootrue.com/widgets/jumpseller"
+    },
+    {
+      "name": "Kajabi",
+      "slug": "kajabi",
+      "pasteInto": "Custom Code block",
+      "breaks": "Custom code renders on the live page; the builder canvas shows a placeholder frame.",
+      "guide": "https://www.blootrue.com/widgets/kajabi"
+    },
+    {
+      "name": "Kartra",
+      "slug": "kartra",
+      "pasteInto": "Custom Code component",
+      "breaks": "Kartra sandboxes some scripts inside the builder preview: the widget always renders correctly on the published page.",
+      "guide": "https://www.blootrue.com/widgets/kartra"
+    },
+    {
+      "name": "Leadpages",
+      "slug": "leadpages",
+      "pasteInto": "HTML widget",
+      "breaks": "Leadpages renders custom HTML on the published page, not always inside the builder preview: judge the result on the live URL.",
+      "guide": "https://www.blootrue.com/widgets/leadpages"
+    },
+    {
+      "name": "LearnWorlds",
+      "slug": "learnworlds",
+      "pasteInto": "Embed section",
+      "breaks": "LearnWorlds renders embed code only after you click Update or open the preview, so a fresh Embed section can look empty while you edit. The Embed learning activity inside a course is a different tool, meant for course content: put the review widget on a site page such as the home page or a course landing page.",
+      "guide": "https://www.blootrue.com/widgets/learnworlds"
+    },
+    {
+      "name": "Lightspeed",
+      "slug": "lightspeed",
+      "pasteInto": "theme HTML element",
+      "breaks": "On templated regions, paste into the code view: visual fields escape script tags.",
+      "guide": "https://www.blootrue.com/widgets/lightspeed"
+    },
+    {
+      "name": "Lodgify",
+      "slug": "lodgify",
+      "pasteInto": "Raw HTML widget",
+      "breaks": "The widget does not render inside the Lodgify editor, only on the published site: click Publish website and open the live URL before deciding it did not work.",
+      "guide": "https://www.blootrue.com/widgets/lodgify"
+    },
+    {
+      "name": "Lovable",
+      "slug": "lovable",
+      "pasteInto": "chat prompt",
+      "breaks": "Lovable builds a React app, so the snippet's class has to become className and the loader script should load once for the whole app, in index.html, rather than inside a page. Lovable does both when you ask. The live site is a snapshot from your last publish, so the widget appears in the preview first and on the live site only after Publish and Update.",
+      "guide": "https://www.blootrue.com/widgets/lovable"
+    },
+    {
+      "name": "Magento",
+      "slug": "magento",
+      "pasteInto": "Page Builder HTML Code element",
+      "breaks": "Always flush the Magento cache after saving: the storefront serves cached markup until you do.",
+      "guide": "https://www.blootrue.com/widgets/magento"
+    },
+    {
+      "name": "Next.js / React",
+      "slug": "nextjs",
+      "pasteInto": "next/script component",
+      "breaks": "A raw <script> tag pasted into a component will not execute, which is what next/script is for: and the snippet's class attribute has to become className or React drops it.",
+      "guide": "https://www.blootrue.com/widgets/nextjs"
+    },
+    {
+      "name": "Notion",
+      "slug": "notion",
+      "pasteInto": "Embed block",
+      "breaks": "Notion does not run raw script embeds: use the widget's URL with the Embed block instead of the HTML snippet.",
+      "guide": "https://www.blootrue.com/widgets/notion"
+    },
+    {
+      "name": "Odoo",
+      "slug": "odoo",
+      "pasteInto": "Embed Code building block",
+      "breaks": "Odoo may show the block frame while editing: the reviews render after you hit Save and view the page outside Edit mode.",
+      "guide": "https://www.blootrue.com/widgets/odoo"
+    },
+    {
+      "name": "OpenCart",
+      "slug": "opencart",
+      "pasteInto": "theme HTML module",
+      "breaks": "Paste in the module's source/code view: the WYSIWYG editor can escape script tags.",
+      "guide": "https://www.blootrue.com/widgets/opencart"
+    },
+    {
+      "name": "Payhip",
+      "slug": "payhip",
+      "pasteInto": "Embed Code section",
+      "breaks": "Payhip runs embed code only when the store is on a custom domain, so a store still on its payhip.com address shows nothing in the section. Connecting a domain is free on every Payhip plan. The Store Builder never previews embed code either, so an empty-looking section in the editor is normal: publish and check the live store.",
+      "guide": "https://www.blootrue.com/widgets/payhip"
+    },
+    {
+      "name": "Podia",
+      "slug": "podia",
+      "pasteInto": "Custom code / embed section",
+      "breaks": "Podia renders embeds on the published page; while editing you may only see the section frame.",
+      "planNote": "Custom code sections may require a paid Podia plan.",
+      "guide": "https://www.blootrue.com/widgets/podia"
+    },
+    {
+      "name": "PrestaShop",
+      "slug": "prestashop",
+      "pasteInto": "free BlooTrue module",
+      "breaks": "No module? Set Allow iframes on HTML fields to Yes under Shop Parameters → General, then paste the iframe version of the widget into Design → Pages → Source code. PrestaShop strips script tags from page content, so the plain embed code will not run there.",
+      "module": {
+        "url": "https://app.blootrue.com/downloads/blootrue-prestashop.zip",
+        "versions": "1.7.8 to 9"
+      },
+      "guide": "https://www.blootrue.com/widgets/prestashop"
+    },
+    {
+      "name": "Replit",
+      "slug": "replit",
+      "pasteInto": "Agent chat prompt",
+      "breaks": "Replit Agent usually builds the front end in React, so the snippet's class must become className and the loader script belongs in index.html, loaded once. Agent does both when you ask. A published Replit app keeps serving the release you last published until you publish again.",
+      "guide": "https://www.blootrue.com/widgets/replit"
+    },
+    {
+      "name": "Shoper",
+      "slug": "shoper",
+      "pasteInto": "Tekst i multimedia module",
+      "breaks": "Shoper cleans HTML when a module is saved, which strips the widget's script unless Wyłącz czyszczenie kodu HTML is switched on first in Ustawienia > Zaawansowane > Bezpieczeństwo. Stores on an older RWD template add the code in a Moduł własny with Tryb set to HTML instead.",
+      "guide": "https://www.blootrue.com/widgets/shoper"
+    },
+    {
+      "name": "Shopify",
+      "slug": "shopify",
+      "pasteInto": "Custom Liquid section",
+      "breaks": "Paste into Custom Liquid, not a Rich Text section: rich text strips script tags. Older vintage themes can use an HTML section or the page's Show HTML editor view.",
+      "guide": "https://www.blootrue.com/widgets/shopify"
+    },
+    {
+      "name": "Showit",
+      "slug": "showit",
+      "pasteInto": "Embed Code widget",
+      "breaks": "Size the Embed Code widget's canvas box to the widget's height per breakpoint: Showit positions are absolute.",
+      "guide": "https://www.blootrue.com/widgets/showit"
+    },
+    {
+      "name": "Site.pro",
+      "slug": "sitepro",
+      "pasteInto": "HTML element",
+      "breaks": "The editor keeps outside code still while you work, so the HTML element can look empty there; Preview and the published site show the widget. Hosting companies hand Site.pro to their customers under their own brand, so the editor may carry your host's name while the menus stay the same.",
+      "planNote": "Site.pro lists the HTML element under its Standard tier; if HTML is missing from the Advanced group, your plan or your host's package needs it added.",
+      "guide": "https://www.blootrue.com/widgets/sitepro"
+    },
+    {
+      "name": "SITE123",
+      "slug": "site123",
+      "pasteInto": "Custom Code page / plugin",
+      "breaks": "SITE123 has no inline HTML element on regular sections: the Custom Code PAGE type (or the Plugins custom-code slot) is the supported way to run embeds.",
+      "guide": "https://www.blootrue.com/widgets/site123"
+    },
+    {
+      "name": "SitePad",
+      "slug": "sitepad",
+      "pasteInto": "Embed widget",
+      "breaks": "SitePad builds a separate published copy of the site, so edits made in the editor reach visitors only after Publish and the Yes, Publish confirmation. SitePad usually comes bundled with a hosting plan and opens from cPanel, Plesk or DirectAdmin, so the host decides which SitePad features a plan includes.",
+      "guide": "https://www.blootrue.com/widgets/sitepad"
+    },
+    {
+      "name": "Softr",
+      "slug": "softr",
+      "pasteInto": "Custom Code block (Blocks → Static)",
+      "breaks": "Softr's Custom code block is available on the Basic plan and above: free workspaces won't render it.",
+      "planNote": "Custom code requires the Softr Basic plan or above.",
+      "guide": "https://www.blootrue.com/widgets/softr"
+    },
+    {
+      "name": "Square Online",
+      "slug": "squareonline",
+      "pasteInto": "embed code section",
+      "breaks": "The editor preview shows a placeholder for custom code: verify on the published URL.",
+      "planNote": "Custom code sections require Square Online Plus or Premium. On the free plan, connect Square instead: no code.",
+      "guide": "https://www.blootrue.com/widgets/squareonline"
+    },
+    {
+      "name": "Squarespace",
+      "slug": "squarespace",
+      "pasteInto": "Code Block",
+      "breaks": "The editor shows Code Blocks as a gray placeholder: the widget renders on the published page.",
+      "planNote": "Code Blocks exist on every Squarespace plan, but JavaScript and iframes only render on Core, Plus, Advanced, Business and Commerce. Not Basic or Personal.",
+      "guide": "https://www.blootrue.com/widgets/squarespace"
+    },
+    {
+      "name": "STRATO",
+      "slug": "strato",
+      "pasteInto": "HTML module",
+      "breaks": "STRATO's editor never renders embedded code, so the reviews appear only in the preview and on the published site. In the classic editor, the Embed widget keeps the size you give it rather than growing with its content, so drag the arrow in its lower-right corner until the whole widget fits.",
+      "guide": "https://www.blootrue.com/widgets/strato"
+    },
+    {
+      "name": "Strikingly",
+      "slug": "strikingly",
+      "pasteInto": "App Store & HTML section",
+      "breaks": "Custom HTML sections on Strikingly require a paid plan (Pro and up): the section won't render on the free tier.",
+      "planNote": "Custom HTML requires Strikingly Pro or higher.",
+      "guide": "https://www.blootrue.com/widgets/strikingly"
+    },
+    {
+      "name": "Subbly",
+      "slug": "subbly",
+      "pasteInto": "Custom HTML element",
+      "breaks": "Subbly's Custom HTML element goes active only once a custom domain is connected, so the widget stays blank while the shop runs on its Subbly address. Sites made with the AI Website Builder take the code through the agent chat instead: paste it, name the section, check the preview and click Publish.",
+      "guide": "https://www.blootrue.com/widgets/subbly"
+    },
+    {
+      "name": "Systeme.io",
+      "slug": "systeme",
+      "pasteInto": "Raw HTML element",
+      "breaks": "The Systeme.io editor canvas may show the raw element frame instead of the rendered reviews: check the live page after saving.",
+      "planNote": "Raw HTML elements are available on every Systeme.io plan, including the free plan.",
+      "guide": "https://www.blootrue.com/widgets/systeme"
+    },
+    {
+      "name": "Teachable",
+      "slug": "teachable",
+      "pasteInto": "Custom HTML block",
+      "breaks": "Custom HTML renders on the published school page; the editor may show the raw block while editing.",
+      "planNote": "Custom code blocks require a paid Teachable plan.",
+      "guide": "https://www.blootrue.com/widgets/teachable"
+    },
+    {
+      "name": "Thinkific",
+      "slug": "thinkific",
+      "pasteInto": "Text & Media section (code view)",
+      "breaks": "Paste the embed in the section's CODE view (</> button): pasting into the normal text view escapes the HTML instead of rendering it.",
+      "guide": "https://www.blootrue.com/widgets/thinkific"
+    },
+    {
+      "name": "Tiendanube",
+      "slug": "tiendanube",
+      "pasteInto": "Código block in a Personalizada section",
+      "breaks": "The Código block belongs to the Ipanema layout, and it publishes your code exactly as written. Content pages and product descriptions strip scripts, so the widget lives in a Personalizada section, one Código block per section. On a classic layout, first make an Ipanema draft of your store: in Diseño, click Probar el nuevo editor (Testar o novo editor on Nuvemshop).",
+      "planNote": "Needs the Ipanema layout, at no extra cost on a paid Tiendanube or Nuvemshop plan; on their free plan, only if the store came with it.",
+      "guide": "https://www.blootrue.com/widgets/tiendanube"
+    },
+    {
+      "name": "Tilda",
+      "slug": "tilda",
+      "pasteInto": "T123: HTML code block",
+      "breaks": "The T123 block executes code only on the PUBLISHED page: the editor and preview show a stub. Publish, then check.",
+      "guide": "https://www.blootrue.com/widgets/tilda"
+    },
+    {
+      "name": "TYPO3",
+      "slug": "typo3",
+      "pasteInto": "Plain HTML element",
+      "breaks": "Plain HTML is on the Special elements tab, which an administrator can hide from editor groups. If it is missing, ask an administrator, or use our free TYPO3 extension (key blootrue, code on GitHub): it adds a BlooTrue widget element and works on cached pages.",
+      "guide": "https://www.blootrue.com/widgets/typo3"
+    },
+    {
+      "name": "Unbounce",
+      "slug": "unbounce",
+      "pasteInto": "Custom HTML element",
+      "breaks": "In the Classic builder the Custom HTML element shows as a placeholder box on the canvas: the reviews render in Preview and on the published page.",
+      "planNote": "Custom code (Smart Builder) requires an Unbounce plan with custom scripts enabled; Classic Custom HTML is available broadly.",
+      "guide": "https://www.blootrue.com/widgets/unbounce"
+    },
+    {
+      "name": "v0",
+      "slug": "v0",
+      "pasteInto": "chat prompt",
+      "breaks": "v0 writes a Next.js app, so the loader goes into the root layout once through next/script, and the snippet's class has to become className. v0 makes both changes when asked. The live site on Vercel changes only after Publish Changes, so the preview shows the widget first.",
+      "guide": "https://www.blootrue.com/widgets/v0"
+    },
+    {
+      "name": "Webador",
+      "slug": "webador",
+      "pasteInto": "Embed Code element",
+      "breaks": "The Embed Code element runs only on the published site. In the editor the spot stays empty, so check the live page before deciding the paste failed.",
+      "planNote": "The Embed Code element comes with Webador's Pro and Business plans; Free and Lite do not have it.",
+      "guide": "https://www.blootrue.com/widgets/webador"
+    },
+    {
+      "name": "Webflow",
+      "slug": "webflow",
+      "pasteInto": "Embed element",
+      "breaks": "The Designer canvas shows a placeholder for custom embeds: use the published site (or preview) to judge the final layout.",
+      "planNote": "Publishing custom-code embeds to a custom domain requires a paid Webflow site plan.",
+      "guide": "https://www.blootrue.com/widgets/webflow"
+    },
+    {
+      "name": "Webnode",
+      "slug": "webnode",
+      "pasteInto": "HTML block",
+      "breaks": "The HTML block renders after publish, not always inside the editor preview.",
+      "planNote": "The HTML/embed block requires a paid Webnode plan (Standard or higher).",
+      "guide": "https://www.blootrue.com/widgets/webnode"
+    },
+    {
+      "name": "Weebly",
+      "slug": "weebly",
+      "pasteInto": "Embed Code element",
+      "breaks": "The editor canvas may show a gray placeholder until you click outside the element; the live page always renders the reviews.",
+      "guide": "https://www.blootrue.com/widgets/weebly"
+    },
+    {
+      "name": "Wix",
+      "slug": "wix",
+      "pasteInto": "Embed HTML element",
+      "breaks": "Wix renders HTML embeds inside a sandboxed iframe: drag the element's frame to the widget's height or the reviews scroll internally.",
+      "guide": "https://www.blootrue.com/widgets/wix"
+    },
+    {
+      "name": "Wix Studio",
+      "slug": "wixstudio",
+      "pasteInto": "Embed HTML element",
+      "breaks": "Same sandbox as classic Wix: size the embed's frame to the widget height per breakpoint, or it scrolls internally.",
+      "guide": "https://www.blootrue.com/widgets/wixstudio"
+    },
+    {
+      "name": "WooCommerce",
+      "slug": "woocommerce",
+      "pasteInto": "Custom HTML block",
+      "breaks": "For per-product placement, add the block to the product template in the Site Editor (block themes): not the product's short description, which escapes scripts.",
+      "guide": "https://www.blootrue.com/widgets/woocommerce"
+    },
+    {
+      "name": "WordPress",
+      "slug": "wordpress",
+      "pasteInto": "Custom HTML block",
+      "breaks": "In the Classic editor paste into the Text tab, not Visual: the visual editor rewrites script tags. The block editor previews the widget correctly.",
+      "planNote": "Self-hosted WordPress: every plan. WordPress.com: every paid plan, starting with Personal; hosting features may have to be activated first. The free plan removes the code.",
+      "guide": "https://www.blootrue.com/widgets/wordpress"
+    },
+    {
+      "name": "Yola",
+      "slug": "yola",
+      "pasteInto": "HTML embed block",
+      "breaks": "Yola never runs custom code inside the Sitebuilder, so the block looks empty while you edit; the reviews appear in Preview and on the published site. Yola lists the HTML embed block as a premium block, so a site on the free plan may be asked to upgrade before the block can be used.",
+      "planNote": "Yola lists custom HTML as a premium block, so a free Yola site may need a paid Yola plan to add it.",
+      "guide": "https://www.blootrue.com/widgets/yola"
+    },
+    {
+      "name": "Zoho Sites",
+      "slug": "zohosites",
+      "pasteInto": "Code Snippet element",
+      "breaks": "Zoho Sites blocks script previews inside the builder for security: the reviews render only after you PUBLISH, not in preview.",
+      "guide": "https://www.blootrue.com/widgets/zohosites"
+    }
+  ]
+}
